@@ -1,0 +1,188 @@
+<!doctype html>
+<title>Maria K. Custodio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+    :root {
+        color-scheme: light;
+        --bg: #fff;
+        --fg: #161616;
+        --muted: #6b6b6b;
+        --line: #e4e4e4
+    }
+
+    body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font: 17px/1.65 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif
+    }
+
+    main {
+        max-width: 720px;
+        margin: auto;
+        padding-block: 48px 80px;
+        padding-inline: 20px
+    }
+
+    h1 {
+        font-size: clamp(2rem, 7vw, 3rem);
+        font-weight: 500;
+        line-height: 1.15;
+        margin: 0 0 48px
+    }
+
+    h2 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin: 0 0 20px
+    }
+
+    section {
+        border-top: 1px solid var(--line);
+        padding-block: 40px
+    }
+
+    .track {
+        margin: 0 0 16px
+    }
+
+    figcaption {
+        font-size: .9rem;
+        margin-bottom: 4px
+    }
+
+    audio {
+        width: 100%
+    }
+
+    .soon {
+        color: var(--muted);
+        font-style: italic
+    }
+
+    .pics {
+        display: grid;
+        gap: 12px;
+        margin-top: 24px;
+        align-items: start
+    }
+
+    .lead {
+        grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr)
+    }
+
+    .two {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .three {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto
+    }
+
+    @media(max-width:500px) {
+
+        .lead,
+        .two {
+            grid-template-columns: 1fr
+        }
+    }
+</style>
+<main>
+    <h1>Maria K. Custodio</h1>
+    <section>
+        <h2>Canada Copse Soundwalk</h2>
+        <figure class="track">
+            <figcaption>Birdsong Zone</figcaption><audio controls preload="metadata"
+                src="audio/birdsong-zone-2.wav"></audio>
+        </figure>
+        <figure class="track">
+            <figcaption>Woodland Birdsong</figcaption><audio controls preload="metadata"
+                src="audio/woodland-birdsong.wav"></audio>
+        </figure>
+        <figure class="track">
+            <figcaption>Water Zone</figcaption><audio controls preload="metadata" src="audio/water-zone.wav"></audio>
+        </figure>
+        <p>This soundwalk (playable via scanning an in-person QR code) spanned the Canada Copse forested area in Egham,
+            with composition triggered according to the GPS on one’s phone. Twenty-six different sound locations made up
+            the soundwalk as shown below. This included spatialised 3D objects. Linked are three examples of audio files
+            from different zones.</p>
+        <p>I had to carefully consider how to musically ‘fuse’ areas together. For example: effectively modulating to
+            related keys, having tempo changes that work together (for example, going into half or double time instead
+            of changing to a completely new tempo), subtly introducing new themes before the walker enters a new area,
+            etc.</p>
+        <div class="pics lead">
+            <div class=""><img src="images/soundwalk-map.jpg" alt="Map of the sound zones across Canada Copse"
+                    loading="lazy"></div>
+            <div class=""><img src="images/studio-desk.jpg" alt="Studio mixing desk and screens" loading="lazy"></div>
+        </div>
+        <div class="pics three">
+            <div class=""><img src="images/birdsong-sign.jpg" alt="Birdsong Zone sign with QR code" loading="lazy">
+            </div>
+            <div class=""><img src="images/woodland-sign.jpg" alt="Woodland Zone sign with QR code" loading="lazy">
+            </div>
+            <div class=""><img src="images/water-sign.jpg" alt="Water Zone sign with QR code" loading="lazy"></div>
+        </div>
+    </section>
+    <section>
+        <h2>In Which You Are Not</h2>
+        <figure class="track">
+            <figcaption>Binaural mix</figcaption><audio controls preload="metadata"
+                src="audio/In%20Which%20You%20Are%20Not%20Binaural.wav"></audio>
+        </figure>
+        <p><a href="audio/In%20Which%20You%20Are%20Not%207.1.4..wav" download>Download the 7.1.4 Dolby Atmos mix (WAV,
+                about 900 MB)</a></p>
+        <p>This piece was based on T.S. Eliot’s poem, ‘East Coker’. Above are the binaural mix and the 7.1.4 mix.</p>
+    </section>
+    <section>
+        <h2>Misty Mayhem Radio Jingle</h2>
+        <figure class="track">
+            <figcaption>Misty Jingle</figcaption><audio controls preload="metadata"
+                src="audio/misty-jingle.wav"></audio>
+        </figure>
+        <figure class="track">
+            <figcaption>Energetic Sweeper</figcaption><audio controls preload="metadata"
+                src="audio/energetic-sweeper.wav"></audio>
+        </figure>
+        <figure class="track">
+            <figcaption>Filthy Sweeper</figcaption><audio controls preload="metadata"
+                src="audio/filthy-sweeper.wav"></audio>
+        </figure>
+        <figure class="track">
+            <figcaption>Piano Sweeper</figcaption><audio controls preload="metadata"
+                src="audio/piano-sweeper.wav"></audio>
+        </figure>
+        <figure class="track">
+            <figcaption>Polite Sweeper</figcaption><audio controls preload="metadata"
+                src="audio/polite-sweeper.wav"></audio>
+        </figure>
+        <figure class="track">
+            <figcaption>Voice Sweeper</figcaption><audio controls preload="metadata"
+                src="audio/voice-sweeper.wav"></audio>
+        </figure>
+        <p>Jingle and sweepers composed for Misty Mayhem radio and performed by Undergraduated Big Band. Recorded and
+            mixed on an SSL Origin desk.</p>
+        <div class="pics two">
+            <div class=""><img src="images/vocal-booth.jpg" alt="Singers recording in the vocal booth" loading="lazy">
+            </div>
+            <div class=""><img src="images/saxophones.jpg" alt="Saxophone section recording" loading="lazy"></div>
+        </div>
+    </section>
+    <section>
+        <h2>Pass Through</h2>
+        <figure class="track">
+            <figcaption>Pass Through</figcaption><audio controls preload="metadata"
+                src="audio/Pass%20Through.wav"></audio>
+        </figure>
+        <p>This composition is made entirely from my processed vocals, making use of creative synthesis techniques.</p>
+    </section>
+</main>
+<script>
+    document.addEventListener('play', e => document.querySelectorAll('audio').forEach(a => a !== e.target && a.pause()), true)
+</script>
